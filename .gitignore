@@ -1,0 +1,15 @@
+# baysoz-authzgate ignore rules — Baysöz Labs <baysozlabs@proton.me>
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.uv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.sarif.json
+*.report.json
+.DS_Store
