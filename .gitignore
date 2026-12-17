@@ -13,3 +13,4 @@ htmlcov/
 *.sarif.json
 *.report.json
 .DS_Store
+uv.lock
